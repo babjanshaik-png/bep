@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Myself</title>
+</head>
+<body bgcolor="pink"><font face ="Comic Sans ms"></font>
+    <h1><u><i>Introducing Myself!!!</i></u></h1>
+    <img src="1673080928343.jpg" height="300" width="200" alt="My Image">
+    <p>Hello everyone, my name is Shaik Babjan. I am 20 years old from Andhra Pradesh, currently pursuing my B.Tech from Jain University in Computer Science.</p>
+    <p>I’m focused on building my skills, pursuing my interests, and shaping my aspirations for the future. I believe in giving my best effort and maintaining a curious mindset.</p>
+    <p>I'm always eager to connect with like-minded individuals and grow through shared experiences. My goal is to contribute positively to society and explore career paths that align with my interests.</p>
+    <p align="center"><a href="Loading_page.html" onclick="handleLinkClick(event)">Click here to go to Home Page</a></p>
+
+    <script>
+        function handleLinkClick(event) {
+            event.preventDefault();
+            const link = event.target.href;
+            alert(`Navigating to: ${event.target.innerText}`);
+            window.location.href = link;
+        }
+    </script>
+</body>
+</html>
